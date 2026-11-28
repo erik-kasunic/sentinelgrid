@@ -146,6 +146,10 @@ docs/DESIGN.md          design decisions and reasoning
 
 Built for education and defensive security. Scores are assessments based on third-party data, not proof. Always verify before acting.
 
+## How it was built
+
+I wanted to try building a complete security tool with AI coding assistants, using only free API tiers (VirusTotal, AbuseIPDB, urlscan.io, Groq and others) and free hosting on Cloudflare and Supabase. I chose the idea, the intelligence sources and the scoring rules, and I reviewed and tested the result myself.
+
 ## Author
 
 **Erik Kasunić**, cybersecurity student at IT-Högskolan (ITHS). [GitHub profile](https://github.com/erik-kasunic)
